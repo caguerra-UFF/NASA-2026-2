@@ -1,0 +1,21 @@
+{
+  "sphere_radius_m": 1737400,
+  "size_px": 1024,
+  "x_min_m": -304000,
+  "y_max_m": 304000,
+  "metres_per_pixel": 593.75,
+  "files": {
+    "normal": "south_cap_normal.webp",
+    "normal_small": "south_cap_normal.webp",
+    "albedo": "south_cap_albedo.webp"
+  },
+  "height_png": {
+    "file": "south_cap_height.png",
+    "size_px": 1024,
+    "metres_per_pixel": 593.75,
+    "metres_above_1737400_m": {
+      "at_0": -4713.95,
+      "at_65535": 1936.11
+    }
+  }
+}

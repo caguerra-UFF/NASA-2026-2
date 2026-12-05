@@ -1,0 +1,1 @@
+{"engine_version":"0.1.0-local","kernels":[],"dems":[],"coverage":{"custom_max_latitude_deg":-80,"window_min":"2023-08-01T00:00:00Z","window_max":"2032-12-31T23:59:59Z","max_duration_hours":1440},"defaults":{"site_id":"CR01","duration_hours":24,"observer_height_m":2},"short_shadow_max_hours":12}

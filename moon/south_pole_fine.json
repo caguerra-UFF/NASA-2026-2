@@ -1,0 +1,21 @@
+{
+  "sphere_radius_m": 1737400,
+  "size_px": 1896,
+  "x_min_m": -75840,
+  "y_max_m": 75840,
+  "metres_per_pixel": 80,
+  "files": {
+    "normal": "south_pole_fine_normal_4k.webp",
+    "normal_small": "south_pole_fine_normal_4k.webp",
+    "albedo": "south_pole_fine_albedo.webp"
+  },
+  "height_png": {
+    "file": "south_pole_fine_height.png",
+    "size_px": 948,
+    "metres_per_pixel": 160,
+    "metres_above_1737400_m": {
+      "at_0": -4376.0,
+      "at_65535": 2363.5
+    }
+  }
+}
